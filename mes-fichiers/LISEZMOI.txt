@@ -1,0 +1,11 @@
+COMMENT AJOUTER UN COURS PUBLIC
+
+1. Place le document dans le dossier mes-fichiers/ en gardant une arborescence claire.
+2. Ouvre data/courses.json.
+3. Ajoute une entrée dans la liste "cours" (voir le modèle dans ce fichier et dans README.md).
+4. Le champ "fichier" doit correspondre exactement au chemin du document, depuis la racine du site.
+5. Envoie le dossier modifié sur GitHub (commit/push). Après publication GitHub Pages, le cours sera visible pour tous.
+
+IMPORTANT : les fichiers déposés depuis le formulaire du site restent locaux à ton navigateur. Ils ne sont PAS publiés pour les visiteurs. Le dossier mes-fichiers/ + data/courses.json sert à publier les cours communs.
+
+Formats conseillés : PDF pour les documents, MP4/WebM pour les vidéos, MP3/OGG pour l'audio, JPG/PNG pour les images. Pour Word ou PowerPoint, convertis de préférence en PDF pour garantir la lecture intégrée.
